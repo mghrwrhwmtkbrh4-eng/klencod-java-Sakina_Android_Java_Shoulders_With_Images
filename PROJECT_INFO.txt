@@ -1,0 +1,7 @@
+سكينة - Android Java
+Package: com.sajid.sakina
+Breathing: inhale 4s, hold 2s, exhale 6s.
+Progressive muscle relaxation: jaw, shoulders, arms, legs/feet; gentle tension 5s, release 10s.
+Daily reminder notifications with user-selected time.
+
+Muscle illustrations: jaw, shoulders, arms, and legs/feet. Each region is manually selectable in the muscle page.
